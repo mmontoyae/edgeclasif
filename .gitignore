@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+respaldo/
+reportes/*.csv
+_shots/
+_harness.py

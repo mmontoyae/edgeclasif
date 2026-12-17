@@ -1,0 +1,6 @@
+id_clase,nombre_clase,descripcion
+1,Persona,Presencia de una persona en el area
+2,Vehiculo,Vehiculo detectado en la escena
+3,Animal,Animal detectado
+4,Ruido,Evento sonoro relevante
+5,Ninguno,Sin evento de interes

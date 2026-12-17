@@ -1,0 +1,3 @@
+id_modelo,nombre,version,tecnica_optim,exactitud
+1,MobileNetV2-Edge,1.0,cuantizacion,94.5
+2,TinyML-Audio,1.0,poda,90.2

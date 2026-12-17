@@ -1,0 +1,5 @@
+id_dispositivo,nombre,tipo,ubicacion,estado
+1,Camara entrada,camara,Puerta principal,activo
+2,Sensor PIR patio,sensor,Patio trasero,activo
+3,Microfono sala,microfono,Sala de monitoreo,activo
+4,Camara parqueo,camara,Estacionamiento,activo
