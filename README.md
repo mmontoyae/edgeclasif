@@ -28,6 +28,23 @@ python app_gui.py      # interfaz gráfica
 python main.py         # versión de consola (menú en terminal)
 ```
 
+
+## Versión online (Streamlit)
+
+Además de la versión de escritorio existe una **versión web** (`streamlit_app.py`)
+con la **misma lógica** (Python + CSV + matplotlib); solo cambia la interfaz a web.
+
+Para probarla localmente:
+```
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
+
+Para publicarla con enlace público (gratis): desplegar este repositorio en
+**Streamlit Community Cloud** (share.streamlit.io) indicando el archivo
+`streamlit_app.py`. Nota: en el entorno online el almacenamiento es temporal
+(los datos se reinician al reiniciar la app).
+
 ## Interfaz
 La aplicación tiene una ventana con pestañas:
 - **Inicio** — panel con indicadores (dispositivos, eventos, clasificaciones, latencia).
